@@ -1,0 +1,11 @@
+{
+  "name": "mitesh-portfolio",
+  "version": "1.0.0",
+  "description": "Mitesh Hatkar — Senior Software Architect Portfolio",
+  "scripts": {
+    "serve": "cd portfolio-site && npx serve . -p 3000",
+    "dev": "cd portfolio-site && npx serve . -p 3000 --cors"
+  },
+  "author": "Mitesh Hatkar",
+  "license": "MIT"
+}

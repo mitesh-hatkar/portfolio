@@ -1,0 +1,11 @@
+# Build outputs
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.log
+.DS_Store
+storage/
+bootstrap/cache/
